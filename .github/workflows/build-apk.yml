@@ -40,3 +40,8 @@ jobs:
         with:
           name: healthifytrack-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
+          - name: Install dependencies & sync Capacitor
+        run: |
+          npm install
+          npx cap add android
+          npx cap sync android
